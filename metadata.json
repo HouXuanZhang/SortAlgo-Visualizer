@@ -1,0 +1,5 @@
+{
+  "name": "SortAlgo Visualizer",
+  "description": "An interactive 2D visualization of 10 classic sorting algorithms. Features step-by-step execution, pseudo-code synchronization, and customizable datasets.",
+  "requestFramePermissions": []
+}
